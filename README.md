@@ -56,6 +56,7 @@ The stories behind the projects, on [Medium](https://medium.com/@simonrothgang):
 |---|---|
 | [I rebuilt Claude Code's terminal UI in Rust. Then I deleted 12,000 lines of it.](https://medium.com/@simonrothgang/i-rebuilt-claude-codes-terminal-ui-in-rust-then-i-deleted-12-000-lines-of-it-e8593a200452) | [claude-code-rust](https://github.com/srothgan/claude-code-rust) |
 | [From 110 ms to 1.5 ms: ten fixes that made my Rust terminal app fast](https://medium.com/@simonrothgang/from-110-ms-to-1-5-ms-ten-fixes-that-made-my-rust-terminal-app-fast-c1c16111080c) | [claude-code-rust](https://github.com/srothgan/claude-code-rust) |
+| [What I wanted from a Gophish successor and why I built Ruphish](https://medium.com/@simonrothgang/what-i-wanted-from-a-gophish-successor-and-why-i-built-ruphish-4c6aa9cc464e) | [ruphish](https://github.com/srothgan/ruphish) |
 | [Launching A Multi-Language Supabase Error Translator NPM Package](https://medium.com/@simonrothgang/my-first-npm-package-a-multi-language-supabase-error-translator-5f0d349855d8) | [supabase-error-translator-js](https://github.com/srothgan/supabase-error-translator-js) |
 
 ---
